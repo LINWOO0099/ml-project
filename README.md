@@ -1,44 +1,16 @@
-# Minimal ML Project
+# Machine Learning Project
 
-This repository contains a small, dependency-free linear regression workflow:
+A small, dependency-free linear-regression workflow for training a model from CSV data and making predictions.
 
-- `train.py`: trains a linear model from CSV data
-- `predict.py`: loads the saved model and predicts for one input
-- `utils.py`: shared parsing, fitting, and prediction helpers
+## Data format
 
-## Data Format
+Use a two-column CSV file with a feature (`x`) and target (`y`). A header row is optional.
 
-Use a 2-column CSV file with:
-
-- column 1: feature (`x`)
-- column 2: target (`y`)
-
-Header row is optional.
-
-Example (`data.csv`):
-
-```csv
-x,y
-1,2
-2,4
-3,6
-4,8
-```
-
-## Train
+## Usage
 
 ```bash
 python train.py --data data.csv --model-out model.json
-```
-
-## Predict
-
-```bash
 python predict.py --model model.json --x 5
 ```
 
-Expected output format:
-
-```text
-prediction=<value>
-```
+See the source files and sample data for more details.
